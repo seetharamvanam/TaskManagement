@@ -1,4 +1,4 @@
-package com.project.taskmanagement.task;
+package com.project.taskmanagement.task.entity;
 
 import jakarta.persistence.*;
 import lombok.*;
@@ -27,6 +27,7 @@ public class Task {
     private String taskDescription;
 
     @Column(name = "task_status", nullable = false)
+    @Enumerated(EnumType.STRING)
     private TaskStatus taskStatus;
 
     @Column(name = "due_date", nullable = false)

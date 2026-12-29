@@ -1,7 +1,7 @@
 package com.project.taskmanagement.task.exception;
 
-public class TaskNotFound extends RuntimeException {
-  public TaskNotFound(String message) {
-    super(message);
-  }
+public class TaskNotFoundException extends RuntimeException {
+    public TaskNotFoundException(String message) {
+        super(message);
+    }
 }
